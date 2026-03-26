@@ -19,14 +19,12 @@ body{
     text-align:center;
 }
 
-/* Title */
 h1{
     color:white;
     font-size:clamp(26px,5vw,42px);
     margin-bottom:20px;
 }
 
-/* Buttons */
 .buttons{
     display:flex;
     gap:20px;
@@ -60,7 +58,6 @@ h1{
     position:relative;
 }
 
-/* Envelope section */
 .envelope-wrapper{
     display:none;
     flex-direction:column;
@@ -78,7 +75,6 @@ h1{
     overflow:hidden;
 }
 
-/* Flap */
 .flap{
     position:absolute;
     width:100%;
@@ -89,7 +85,6 @@ h1{
     transform-origin:top;
 }
 
-/* Letter */
 .letter{
     position:absolute;
     width:90%;
@@ -119,7 +114,6 @@ h1{
     transform:translateY(-20px);
 }
 
-/* Floating hearts */
 .heart{
     position:absolute;
     color:white;
@@ -156,7 +150,6 @@ h1{
     </div>
 </div>
 
-<!-- WORKING Romantic Music -->
 <audio id="bgMusic" loop>
     <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_5b6d1f0a8e.mp3?filename=romantic-love-11567.mp3" type="audio/mp3">
 </audio>
@@ -169,14 +162,12 @@ personName + ", will you be my Valentine? 💖";
 
 const noBtn = document.getElementById("noBtn");
 
-/* Move NO button */
 noBtn.addEventListener("mouseover",()=>{
     const x = Math.random()*300 - 150;
     const y = Math.random()*200 - 100;
     noBtn.style.transform = `translate(${x}px, ${y}px)`;
 });
 
-/* Show envelope + play music */
 function showEnvelope(){
     document.querySelector(".buttons").style.display="none";
     document.getElementById("question").style.display="none";
@@ -190,12 +181,10 @@ function showEnvelope(){
     music.play().catch(()=>{});
 }
 
-/* Open envelope */
 function openEnvelope(){
     document.getElementById("envelope").classList.toggle("open");
 }
 
-/* Floating hearts */
 function createHeart(){
     const heart=document.createElement("div");
     heart.classList.add("heart");
